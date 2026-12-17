@@ -13,6 +13,7 @@ import image5 from "../assets/img/image5.png";
 import image6 from "../assets/img/image.png";
 import image7 from "../assets/img/image7.png";
 import image8 from "../assets/img/image8.png";
+import image9 from "../assets/img/image9.png";
 
 const projects = [
   {
@@ -27,6 +28,16 @@ const projects = [
   },
   {
     number: "02",
+    title: "Bharat Defence Gear Traders",
+    image: image9,
+    description:
+      "An e-commerce storefront for a manufacturer and distributor of defence-grade apparel and gear, featuring a product catalog, search, a shopping bag, and a clean, responsive shopping experience.",
+    details: ["E-commerce", "Product Catalog", "Search", "Shopping Bag"],
+    link: "https://bdg-traders.vercel.app/",
+    linkLabel: "Open live demo",
+  },
+  {
+    number: "03",
     title: "Payzo — Digital Wallet",
     image: image8,
     description:
@@ -36,7 +47,7 @@ const projects = [
     linkLabel: "Open live demo",
   },
   {
-    number: "03",
+    number: "04",
     title: "ZeroBank — Core Banking",
     image: image6,
     description:
@@ -46,7 +57,7 @@ const projects = [
     linkLabel: "Open live demo",
   },
   {
-    number: "04",
+    number: "05",
     title: "Weather-X",
     image: image5,
     description:
@@ -56,7 +67,7 @@ const projects = [
     linkLabel: "Open live demo",
   },
   {
-    number: "05",
+    number: "06",
     title: "Portfolio Studio",
     image: image4,
     description:
